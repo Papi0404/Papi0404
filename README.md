@@ -86,29 +86,36 @@ const director = {
 
 ### 🏯 `02 // FEATURED DEPLOYMENTS & REPOSITORIES`
 
-<div align="center">
-  <p>
-    <a href="https://github.com/Papi0404/Lumina-lms">
-      <img width="48%" src="https://github-readme-stats-mu-silk.vercel.app/api/pin/?username=Papi0404&repo=Lumina-lms&bg_color=19131e&title_color=ff4d4f&text_color=f7cad0&icon_color=ffb703&border_color=d62828&border_radius=12" alt="Lumina-lms" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/Papi0404/Ecomind-AI">
-      <img width="48%" src="https://github-readme-stats-mu-silk.vercel.app/api/pin/?username=Papi0404&repo=Ecomind-AI&bg_color=19131e&title_color=ff4d4f&text_color=f7cad0&icon_color=ffb703&border_color=d62828&border_radius=12" alt="Ecomind-AI" />
-    </a>
-  </p>
-  <p>
-    <a href="https://github.com/Papi0404/iconara">
-      <img width="48%" src="https://github-readme-stats-mu-silk.vercel.app/api/pin/?username=Papi0404&repo=iconara&bg_color=19131e&title_color=ff4d4f&text_color=f7cad0&icon_color=ffb703&border_color=d62828&border_radius=12" alt="iconara" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/Papi0404/Eight-Canteen">
-      <img width="48%" src="https://github-readme-stats-mu-silk.vercel.app/api/pin/?username=Papi0404&repo=Eight-Canteen&bg_color=19131e&title_color=ff4d4f&text_color=f7cad0&icon_color=ffb703&border_color=d62828&border_radius=12" alt="Eight-Canteen" />
-    </a>
-  </p>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:19131e,25:d62828,50:ffb703,75:d62828,100:19131e&height=3" width="100%" alt="divider" />
-
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Papi0404/Lumina-lms"><b>🔥 Lumina-lms</b></a><br />
+      <sub>Learning Management System modern untuk pengelolaan kelas, materi, dan evaluasi interaktif.</sub><br /><br />
+      <img src="https://img.shields.io/github/stars/Papi0404/Lumina-lms?style=flat-square&color=ffb703&labelColor=19131e" alt="Stars" />
+      <img src="https://img.shields.io/github/languages/top/Papi0404/Lumina-lms?style=flat-square&color=d62828&labelColor=19131e" alt="Language" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Papi0404/Ecomind-AI"><b>🤖 Ecomind-AI</b></a><br />
+      <sub>Platform berbasis AI untuk asisten cerdas, otomasi analitik, dan efisiensi alur kerja.</sub><br /><br />
+      <img src="https://img.shields.io/github/stars/Papi0404/Ecomind-AI?style=flat-square&color=ffb703&labelColor=19131e" alt="Stars" />
+      <img src="https://img.shields.io/github/languages/top/Papi0404/Ecomind-AI?style=flat-square&color=d62828&labelColor=19131e" alt="Language" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Papi0404/iconara"><b>⚡ iconara</b></a><br />
+      <sub>Koleksi &amp; manajemen aset UI/ikon yang ringan, cepat, dan mudah diintegrasikan.</sub><br /><br />
+      <img src="https://img.shields.io/github/stars/Papi0404/iconara?style=flat-square&color=ffb703&labelColor=19131e" alt="Stars" />
+      <img src="https://img.shields.io/github/languages/top/Papi0404/iconara?style=flat-square&color=d62828&labelColor=19131e" alt="Language" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Papi0404/Eight-Canteen"><b>🍜 Eight-Canteen</b></a><br />
+      <sub>Aplikasi web &amp; Android pemesanan kantin SMKN 8 Jakarta secara digital dan real-time.</sub><br /><br />
+      <img src="https://img.shields.io/github/stars/Papi0404/Eight-Canteen?style=flat-square&color=ffb703&labelColor=19131e" alt="Stars" />
+      <img src="https://img.shields.io/github/languages/top/Papi0404/Eight-Canteen?style=flat-square&color=d62828&labelColor=19131e" alt="Language" />
+    </td>
+  </tr>
+</table>
 ### ⚡ `03 // PYRO ARSENAL & ARCHITECTURE`
 
 <div align="center">
