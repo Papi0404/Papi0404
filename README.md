@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- ANIMATED PYRO WAVE HEADER -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:19131e,40:6a040f,78:d62828,100:ff4d4f&height=185&section=header&text=PAPI0404%20//%2077TH%20DIRECTOR&fontSize=40&fontColor=fff5f5&fontAlignY=36&desc=Fullstack%20Software%20Engineer%20%E2%80%A2%20Systems%20Architect%20%E2%80%A2%20AI%20%26%20MCP%20Builder&descSize=15&descAlignY=58&descColor=ffb703&animation=fadeIn" width="100%" alt="Papi0404 Pyro Header" />
+   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:19131e,40:6a040f,78:d62828,100:ff4d4f&height=185&section=header&text=PAPI0404%20//%2077TH%20DIRECTOR&fontSize=38&fontColor=fff5f5&fontAlignY=38&desc=Fullstack%20Engineer%20-%20Systems%20Architect%20-%20AI%20%2B%20MCP%20Builder&descSize=15&descAlignY=60&animation=fadeIn" width="100%" alt="Papi0404 Pyro Header" />
 
   <!-- HU TAO HERO BANNER -->
   <a href="https://github.com/Papi0404">
